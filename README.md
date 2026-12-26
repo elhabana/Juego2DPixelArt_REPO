@@ -4,8 +4,6 @@
 
 ![Dragon Escape: the green dinosaur among stone platforms, with a gem on the right](docs/cover.webp)
 
-> The latest version of the game is in the [`ProyectoGrupal_FaseDesarrollo`](https://github.com/elhabana/Juego2DPixelArt_REPO/tree/ProyectoGrupal_FaseDesarrollo) branch.
-
 ## What it does
 
 - **Four levels:** each one built with tilemaps by a different member of the team.
@@ -26,20 +24,20 @@
 
 ## Code
 
-All in [`Assets/Scripts`](https://github.com/elhabana/Juego2DPixelArt_REPO/tree/ProyectoGrupal_FaseDesarrollo/Juego2DPixelArt_Proyecto/Assets/Scripts):
+All in [`Assets/Scripts`](Juego2DPixelArt_Proyecto/Assets/Scripts):
 
 | Script | Role |
 |---|---|
-| [`PlayerController`](https://github.com/elhabana/Juego2DPixelArt_REPO/blob/ProyectoGrupal_FaseDesarrollo/Juego2DPixelArt_Proyecto/Assets/Scripts/PlayerController.cs) | Movement, jump, shooting and lives |
-| [`BossScript`](https://github.com/elhabana/Juego2DPixelArt_REPO/blob/ProyectoGrupal_FaseDesarrollo/Juego2DPixelArt_Proyecto/Assets/Scripts/BossScript.cs) | Boss detection, attacks and life |
-| [`PointsSystem`](https://github.com/elhabana/Juego2DPixelArt_REPO/blob/ProyectoGrupal_FaseDesarrollo/Juego2DPixelArt_Proyecto/Assets/Scripts/PointsSystem.cs) | Gems and exit coin |
-| [`falliingplatform`](https://github.com/elhabana/Juego2DPixelArt_REPO/blob/ProyectoGrupal_FaseDesarrollo/Juego2DPixelArt_Proyecto/Assets/Scripts/falliingplatform.cs) | Platforms that fall and come back |
-| [`AudioManager`](https://github.com/elhabana/Juego2DPixelArt_REPO/blob/ProyectoGrupal_FaseDesarrollo/Juego2DPixelArt_Proyecto/Assets/Scripts/AudioManager.cs) | Music and sound effects |
+| [`PlayerController`](Juego2DPixelArt_Proyecto/Assets/Scripts/PlayerController.cs) | Movement, jump, shooting and lives |
+| [`BossScript`](Juego2DPixelArt_Proyecto/Assets/Scripts/BossScript.cs) | Boss detection, attacks and life |
+| [`PointsSystem`](Juego2DPixelArt_Proyecto/Assets/Scripts/PointsSystem.cs) | Gems and exit coin |
+| [`falliingplatform`](Juego2DPixelArt_Proyecto/Assets/Scripts/falliingplatform.cs) | Platforms that fall and come back |
+| [`AudioManager`](Juego2DPixelArt_Proyecto/Assets/Scripts/AudioManager.cs) | Music and sound effects |
 
 ## Open the project
 
 1. Install [Git LFS](https://git-lfs.com), needed to download the images, sounds and scenes.
-2. Clone the branch with the game: `git clone -b ProyectoGrupal_FaseDesarrollo https://github.com/elhabana/Juego2DPixelArt_REPO.git`
+2. Clone the repository: `git clone https://github.com/elhabana/Juego2DPixelArt_REPO.git`
 3. Open the `Juego2DPixelArt_Proyecto` folder with Unity **6000.2.10f1**.
 4. Open `Assets/Scenes/MainMenu.unity` and press Play.
 
